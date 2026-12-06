@@ -1,9 +1,9 @@
 name: Lint & Format with Ruff and UV
 on:
   push:
-    branches: ["main"]
+    branches: ["main","step-06-git-workflow"]
   pull_request:
-    branches: ["main"]
+    branches: ["main","step-06-git-workflow"]
 
 jobs:
   quality:
